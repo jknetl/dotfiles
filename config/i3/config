@@ -402,7 +402,7 @@ exec --no-startup-id set WAYLAND_DISPLAY
 #Startup application
 exec --no-startup-id /usr/lib/gnome-settings-daemon/gnome-settings-daemon
 #exec redshift-gtk
-exec redshift-gtk -l 49.39:15.58 -t 6000:3000 -g 0.8 -m randr
+exec redshift-gtk
 #exec gnome-terminal
 # skip hexchat in favour of weechat
 #exec hexchat
