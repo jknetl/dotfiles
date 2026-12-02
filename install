@@ -39,6 +39,8 @@ CONFIGS=(tmux.conf
          config/helix/config.toml
          config/helix/languages.toml
          config/herdr/config.toml
+         config/herdr-app/keys.json
+         config/herdr-app/settings.json
          config/tilda/config_0
          config/gtk-3.0/settings.ini
          config/gtk-4.0/settings.ini
