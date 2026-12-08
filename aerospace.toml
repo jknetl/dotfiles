@@ -177,10 +177,10 @@ alt-g = 'exec-and-forget ~/bin/aerospace-remove-ghost-windows.sh'
 
 # Launchers alt-enter = 'exec-and-forget open -n /Applications/iTerm.app'
 # alt-c = 'exec-and-forget open -n /Applications/Alacritty.app'
-alt-c = 'exec-and-forget open -n /Applications/Ghostty.app/'
-alt-b = 'exec-and-forget open -n /Applications/Firefox.app'
+# alt-c = 'exec-and-forget open -n /Applications/Ghostty.app/'
+# alt-b = 'exec-and-forget open -n /Applications/Firefox.app'
 ctrl-alt-b = 'exec-and-forget open -na /Applications/Firefox.app --args -P'
-alt-t = 'exec-and-forget open ~'                                            # T for Tree
+# alt-t = 'exec-and-forget open ~'                                            # T for Tree
 
 # alt-b = 'exec-and-forget open -n /Applications/Zen.app'
 # ctrl-alt-b = 'exec-and-forget open -na /Applications/Zen.app --args -P'
