@@ -52,7 +52,7 @@
   @tab q    w    e    r    t    y    u    i    o    p    bspc ]   \
   @cap @a   @s   @d   @f   g    h    @j   @k   @l   @;   @quo ret
   lsft z    x    c    v    b    n    m    ,    .    /    rsft
-  fn   lctl lalt lmet           @spc-arr            @sym @nav rctl
+  fn   lctl lalt lmet           @spc-arr            @nav @sym rctl
 )
 
 (deflayer navigation
