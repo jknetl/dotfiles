@@ -1,0 +1,2 @@
+# herdr-core does not inherit XDG_CONFIG_HOME, so nu would read ~/Library/Application Support/nushell instead of the dotfiles config
+shell = ["/usr/bin/env", "XDG_CONFIG_HOME=/Users/jakub.knetl/.config", "nu"]

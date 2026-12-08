@@ -41,6 +41,8 @@ CONFIGS=(tmux.conf
          config/herdr/config.toml
          config/herdr-app/keys.json
          config/herdr-app/settings.json
+         config/herdr-app/themes/catppuccin-mocha.json
+         config/herdr-core/config.toml
          config/tilda/config_0
          config/gtk-3.0/settings.ini
          config/gtk-4.0/settings.ini

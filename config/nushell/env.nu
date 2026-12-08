@@ -100,3 +100,6 @@ carapace _carapace nushell | save --force $"($nu.home-dir)/.cache/carapace/init.
 
 let mise_path = $nu.default-config-dir | path join mise.nu
 ^mise activate nu | save $mise_path --force
+
+# Terminals launched outside the zsh chain (herdr-core) do not inherit LS_COLORS, and nu falls back to its brighter built-in palette
+$env.LS_COLORS = ($env.LS_COLORS? | default "di=1;36:ln=35:so=32:pi=33:ex=31:bd=34;46:cd=34;43:su=30;41:sg=30;46:tw=30;42:ow=30;43")
