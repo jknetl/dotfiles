@@ -99,43 +99,43 @@
   ;;  - typed within idle-* ms after another key           -> letter (require-prior-idle-ms)
   ;;  - tapped then re-pressed within quick-tap ms         -> letter again (quick-tap-ms)
   a (tap-hold-opposite-hand-release $tt-pinky a lctl
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 s d f) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
   s (tap-hold-opposite-hand-release $tt-ring s lalt
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 a d f) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
   d (tap-hold-opposite-hand-release $tt-middy d lmet
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 a s f) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
   f (tap-hold-opposite-hand-release $tt-index f lsft
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 a s d) (neutral hold)
     (require-prior-idle $idle-index) (tap-repress-timeout $quick-tap))
   j (tap-hold-opposite-hand-release $tt-index j rsft
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 k l ;) (neutral hold)
     (require-prior-idle $idle-index) (tap-repress-timeout $quick-tap))
   k (tap-hold-opposite-hand-release $tt-middy k rmet
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 j l ;) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
   l (tap-hold-opposite-hand-release $tt-ring l ralt
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 j k ;) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
   ; (tap-hold-opposite-hand-release $tt-pinky ; rctl
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 j k l) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
 )
 
 (defalias
   sym-j (tap-hold-opposite-hand-release $tt-index 4 rsft
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 k l ;) (neutral hold)
     (require-prior-idle $idle-index) (tap-repress-timeout $quick-tap))
   sym-k (tap-hold-opposite-hand-release $tt-middy 5 rmet
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 j l ;) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
   sym-l (tap-hold-opposite-hand-release $tt-ring 6 ralt
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 j k ;) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
   sym-scln (tap-hold-opposite-hand-release $tt-pinky - rctl
-    (timeout hold) (same-hand tap) (neutral-keys spc f13) (neutral hold)
+    (timeout hold) (same-hand tap) (neutral-keys spc f13 j k l) (neutral hold)
     (require-prior-idle $idle-other) (tap-repress-timeout $quick-tap))
 )
 
