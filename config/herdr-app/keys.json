@@ -129,7 +129,17 @@
     "cmd-shift-8": "space.select:8",
     "cmd-shift-9": "space.select:9",
     "cmd-shift-t": "tab.rename",
-    "cmd-shift-s": "space.rename"
+    "cmd-shift-s": "space.rename",
+    "cmd-space shift-g": {
+      "command": "tab.new",
+      "args": {
+        "name": "lazygit",
+        "argv": [
+          "exec",
+          "lazygit"
+        ]
+      }
+    }
   },
   "terminal": {
     "cmd-f": "send:\u0006",
