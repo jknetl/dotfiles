@@ -16,6 +16,7 @@
     "cmd-[": "agent.prev",
     "cmd-shift-l": "layout.switch",
     "cmd-shift-n": "space.new",
+    "cmd-p": "mod.open:picker",
     "cmd-shift-p": "app.palette",
     "cmd-,": "tab.prev",
     "cmd-=": "pane.split:down",
@@ -162,7 +163,6 @@
     "cmd-shift-f": "terminal.search",
     "cmd-shift-a": "terminal.select_all",
     "cmd-d": "send:\u0004",
-    "cmd-p": "send:\u0010",
     "cmd-g": "send:\u0007"
   }
 }
