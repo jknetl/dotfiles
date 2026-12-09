@@ -64,7 +64,7 @@
     "ctrl-k": "pane.go:up",
     "ctrl-l": "pane.go:right",
     "cmd-n": "pane.split:right",
-    "ctrl-g": {
+    "ctrl-shift-g": {
       "command": "tab.new",
       "args": {
         "name": "lazygit",
@@ -74,7 +74,7 @@
         ]
       }
     },
-    "ctrl-y": {
+    "ctrl-shift-y": {
       "command": "tab.new",
       "args": {
         "name": "yazi",
@@ -99,7 +99,7 @@
     "cmd-j": "pane.go:down",
     "cmd-k": "pane.go:up",
     "cmd-l": "pane.go:right",
-    "cmd-g": {
+    "cmd-shift-g": {
       "command": "tab.new",
       "args": {
         "name": "lazygit",
@@ -109,7 +109,7 @@
         ]
       }
     },
-    "cmd-y": {
+    "cmd-shift-y": {
       "command": "tab.new",
       "args": {
         "name": "yazi",
