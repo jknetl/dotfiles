@@ -109,6 +109,13 @@
         ]
       }
     },
+    "cmd-shift-h": {
+      "command": "pane.split",
+      "args": {
+        "direction": "right",
+        "mod": "git-panel"
+      }
+    },
     "cmd-shift-y": {
       "command": "tab.new",
       "args": {
