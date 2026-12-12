@@ -3,7 +3,7 @@
   "sounds": {
     "enabled": true
   },
-  "font": "MesloLGM Nerd Font",
+  "font": "MesloLGS Nerd Font",
   "font_size": 14,
   "font_weight": 500,
   "font_ligatures": false,
