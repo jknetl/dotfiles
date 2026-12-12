@@ -39,8 +39,6 @@ CONFIGS=(tmux.conf
          config/helix/config.toml
          config/helix/languages.toml
          config/herdr/config.toml
-         config/herdr-app/keys.json
-         config/herdr-app/settings.json
          config/herdr-app/themes/catppuccin-mocha.json
          config/herdr-core/config.toml
          config/tilda/config_0
@@ -98,6 +96,13 @@ CONFIGS=(tmux.conf
 
 #config files linked only on macOS
 MACOS_CONFIGS=(config/ghostty/config-mac
+               "config/herdr-app/keys-macos.json:config/herdr-app/keys.json"
+               "config/herdr-app/settings-macos.json:config/herdr-app/settings.json"
+               )
+
+#config files linked only on Linux
+LINUX_CONFIGS=("config/herdr-app/keys-linux.json:config/herdr-app/keys.json"
+               "config/herdr-app/settings-linux.json:config/herdr-app/settings.json"
                )
 
 SCRIPTS=(
@@ -151,16 +156,19 @@ function platform_configs {
   local configs=("${CONFIGS[@]}")
   if [ "$(uname)" = "Darwin" ]; then
     configs+=("${MACOS_CONFIGS[@]}")
+  else
+    configs+=("${LINUX_CONFIGS[@]}")
   fi
   printf '%s\n' "${configs[@]}"
 }
 
 function backup {
-    for file in $(platform_configs)
+    for entry in $(platform_configs)
     do
-        if [ -e "$dotfile_prefix$file" ]
+        local dest="${entry#*:}"
+        if [ -e "$dotfile_prefix$dest" ]
         then
-            cp "$dotfile_prefix$file" "$dotfile_prefix${file}.bck"
+            cp "$dotfile_prefix$dest" "$dotfile_prefix${dest}.bck"
         fi
     done
 
@@ -187,20 +195,23 @@ function backup {
 }
 
 function create_links {
-  for file in $(platform_configs)
+  for entry in $(platform_configs)
   do
+      local src="${entry%%:*}"
+      local dest="${entry#*:}"
+
       #Create config file directory
-      if [ "." != $(dirname $file) ]
+      if [ "." != "$(dirname "$dest")" ]
       then
-          mkdir -p $dotfile_prefix$(dirname $file)
+          mkdir -p "$dotfile_prefix$(dirname "$dest")"
       fi
 
-      if [ -e "$dotfile_prefix$file" ]
+      if [ -e "$dotfile_prefix$dest" ] || [ -L "$dotfile_prefix$dest" ]
       then
-          rm -rf "$dotfile_prefix$file"
+          rm -rf "$dotfile_prefix$dest"
       fi
 
-      ln -s "$REPO_PATH$file" "$dotfile_prefix$file"
+      ln -s "$REPO_PATH$src" "$dotfile_prefix$dest"
   done
 
   for module in "${MODULES[@]}"; do
