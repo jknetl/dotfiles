@@ -1,2 +1,2 @@
-# herdr-core does not inherit XDG_CONFIG_HOME, so nu would read ~/Library/Application Support/nushell (macOS) instead of the dotfiles config
-shell = ["/bin/sh", "-c", "XDG_CONFIG_HOME=\"$HOME/.config\" exec nu"]
+# herdr-core does not inherit XDG_CONFIG_HOME or Homebrew PATH, so nu would read ~/Library/Application Support/nushell (macOS) or not be found on Linux
+shell = ["/bin/sh", "-c", "PATH=\"/home/linuxbrew/.linuxbrew/bin:/opt/homebrew/bin:$PATH\" XDG_CONFIG_HOME=\"$HOME/.config\" exec nu"]
