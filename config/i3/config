@@ -168,6 +168,7 @@ bindsym $mod+z exec i3-msg [class="zoom"] focus
 
 #### RULES
 for_window [class="Evolution-alarm-notify"] floating enable
+for_window [class="Handy"] floating enable
 for_window [class="Evolution-alarm-notify"] resize set 600 400
 for_window [class="Thunar"] floating enable
 for_window [class="org.gnome.Nautilus"] floating enable
