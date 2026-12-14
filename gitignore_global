@@ -8,6 +8,9 @@
 # MacOS
 .DS_Store
 
+# Personal notes
+*.jkgi.md
+
 ### Intellij ###
 .idea
 *.iml
