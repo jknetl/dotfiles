@@ -32,7 +32,7 @@
 	diffw = diff --word-diff
 	fpush = push --force-with-lease
 	wt = worktree
-	backup = !git tag \"backup/$(git rev-parse --abbrev-ref HEAD)_$(date +%Y%m%d%H%M)\"
+	backup = !git branch \"backup/$(git rev-parse --abbrev-ref HEAD)_$(date +%Y%m%d%H%M)\"
 [user]
 	name = Jakub Knetl
 	email = knetl.j@gmail.com
