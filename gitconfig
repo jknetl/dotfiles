@@ -16,7 +16,6 @@
   autoSetupRemote = true
 [fetch]
   prune = true
-  pruneTags = true
   all = true
 [alias]
   ci = commit
