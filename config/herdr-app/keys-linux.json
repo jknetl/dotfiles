@@ -5,7 +5,7 @@
     "ctrl-alt-h": "app.hide_others",
     "ctrl-m": "window.minimize",
     "ctrl-t": "tab.new",
-    "ctrl-space w": "tab.close",
+    "ctrl-space x": "tab.close",
     "ctrl-tab": "tab.next",
     "ctrl-shift-tab": "tab.prev",
     "ctrl-}": "tab.next",
