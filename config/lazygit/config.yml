@@ -68,3 +68,8 @@ customCommands:
         title: New branch name
         key: BranchName
     command: git branch {{.Form.BranchName | quote}} {{.SelectedSubCommit.Hash}}
+  - key: "<c-b>"
+    context: global
+    description: Backup current branch (git backup)
+    command: git backup
+    output: log
