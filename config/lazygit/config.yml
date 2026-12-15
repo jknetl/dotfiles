@@ -27,6 +27,10 @@ gui:
       - "#cdd6f4"
     authorColors:
       "*": "#b4befe"
+keybinding:
+  commits:
+    moveDownCommit: "<ctrl+down>"
+    moveUpCommit: "<ctrl+up>"
 git:
   diffRenderers:
     - colorArg: always
